@@ -1,4 +1,3 @@
-# Healper functions from Unstructured liberary
 from langchain_community.document_loaders import UnstructuredPDFLoader
 from langchain_community.document_loaders import OnlinePDFLoader
 from pathlib import Path
