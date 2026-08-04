@@ -10,7 +10,7 @@ def upload_Pdf():
         raise FileNotFoundError("Pdf not found")
     
     loader = UnstructuredPDFLoader(str(path))
-    return loader.load()
+    return pdf_path, loader.load()
 
 
 

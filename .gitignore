@@ -1,1 +1,3 @@
 .vscode/
+._pycache_/
+.chroma_db/chroma_db/
